@@ -1,0 +1,22 @@
+{
+  "name": "@hexlet/zustand-examples",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "pnpm -r run build",
+    "lint": "oxlint . && oxfmt --check .",
+    "lint:fix": "oxfmt . && oxlint --fix .",
+    "test": "pnpm test:unit && pnpm test:e2e",
+    "test:unit": "pnpm --dir board test",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.95.0"
+  },
+  "engines": {
+    "node": ">=26"
+  },
+  "packageManager": "pnpm@12.6.0"
+}
